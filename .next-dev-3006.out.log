@@ -1,0 +1,19 @@
+
+> onetwc-website@1.0.0 dev
+> next dev --hostname 127.0.0.1 --port 3006
+
+   ▲ Next.js 15.5.19
+   - Local:        http://127.0.0.1:3006
+   - Network:      http://127.0.0.1:3006
+
+ ✓ Starting...
+ ✓ Ready in 1644ms
+ ○ Compiling / ...
+ ✓ Compiled / in 3.6s (1452 modules)
+ GET / 200 in 4772ms
+ GET / 200 in 4701ms
+ ✓ Compiled in 917ms (1443 modules)
+ GET / 200 in 131ms
+ GET / 200 in 81ms
+ GET / 200 in 34ms
+ GET / 200 in 55ms
